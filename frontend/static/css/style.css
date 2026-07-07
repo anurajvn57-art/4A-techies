@@ -1,0 +1,396 @@
+/* ===========================================
+   GLOBAL STYLES
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:var(--background);
+
+    color:var(--text-primary);
+
+    font-family:var(--body-font);
+
+    line-height:1.8;
+
+}
+
+/* ===========================================
+   CONTAINER
+=========================================== */
+
+.container{
+
+    width:90%;
+    max-width:var(--container-width);
+
+    margin:auto;
+
+}
+
+/* ===========================================
+   NAVBAR
+=========================================== */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:var(--surface);
+
+    border-bottom:1px solid var(--border);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+.logo h1{
+
+    font-family:var(--display-font);
+
+    color:var(--gold);
+
+    letter-spacing:2px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:var(--text-primary);
+
+    font-family:var(--display-font);
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--gold);
+
+}
+
+/* ===========================================
+   MAIN SECTION
+=========================================== */
+
+main{
+
+    min-height:80vh;
+
+    padding:60px 8%;
+
+}
+
+/* ===========================================
+   HEADINGS
+=========================================== */
+
+h1,h2,h3{
+
+    font-family:var(--heading-font);
+
+    font-weight:600;
+
+}
+
+h1{
+
+    font-size:var(--hero-size);
+
+}
+
+h2{
+
+    font-size:var(--heading-size);
+
+    margin-bottom:25px;
+
+}
+
+h3{
+
+    font-size:var(--subheading-size);
+
+}
+
+p{
+
+    font-size:var(--body-size);
+
+    color:var(--text-secondary);
+
+}
+
+/* ===========================================
+   SECTION TITLE
+=========================================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    color:var(--gold);
+
+    font-family:var(--display-font);
+
+    letter-spacing:3px;
+
+    font-size:14px;
+
+}
+
+/* ===========================================
+   CARD
+=========================================== */
+
+.card{
+
+    background:var(--surface);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius);
+
+    padding:35px;
+
+    margin:30px 0;
+
+    box-shadow:var(--card-shadow);
+
+}
+
+/* ===========================================
+   BUTTON
+=========================================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:14px 35px;
+
+    background:var(--gold-gradient);
+
+    color:#1C1714;
+
+    text-decoration:none;
+
+    font-family:var(--display-font);
+
+    border:none;
+
+    border-radius:var(--radius);
+
+    cursor:pointer;
+
+    box-shadow:var(--button-shadow);
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+    filter:brightness(110%);
+
+}
+
+/* ===========================================
+   INPUTS
+=========================================== */
+
+input,
+select{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:8px;
+
+    margin-bottom:20px;
+
+    background:var(--surface);
+
+    color:var(--text-primary);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius);
+
+    font-family:var(--body-font);
+
+    font-size:16px;
+
+}
+
+input:focus,
+select:focus{
+
+    outline:none;
+
+    border:1px solid var(--gold);
+
+}
+
+/* ===========================================
+   LABELS
+=========================================== */
+
+label{
+
+    font-family:var(--display-font);
+
+    color:var(--gold);
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+}
+
+/* ===========================================
+   TABLE
+=========================================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:30px;
+
+}
+
+th{
+
+    background:var(--gold);
+
+    color:#1C1714;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:15px;
+
+    border:1px solid var(--border);
+
+    text-align:center;
+
+}
+
+/* ===========================================
+   ANALYSIS IMAGE
+=========================================== */
+
+.analysis-image{
+
+    width:100%;
+
+    max-width:900px;
+
+    display:block;
+
+    margin:40px auto;
+
+    border:2px solid var(--gold);
+
+    border-radius:6px;
+
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+footer{
+
+    margin-top:60px;
+
+    background:var(--surface);
+
+    border-top:1px solid var(--border);
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+footer h3{
+
+    color:var(--gold);
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================================
+   LISTS
+=========================================== */
+
+ul{
+
+    padding-left:25px;
+
+}
+
+li{
+
+    margin-bottom:12px;
+
+    color:var(--text-secondary);
+
+    font-size:1.05rem;
+
+}

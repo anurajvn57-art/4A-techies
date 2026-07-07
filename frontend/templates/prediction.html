@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+
+{% block title %}
+Prediction | PlacementIQ
+{% endblock %}
+
+{% block content %}
+
+<section>
+
+    <div class="section-title">
+
+        <span>VOLUME IV</span>
+
+        <h1>Placement Prediction</h1>
+
+        <p>
+            Enter the student's academic details below to predict placement.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <form action="/predict" method="POST">
+
+            <label>CGPA</label>
+            <input
+                type="number"
+                step="0.01"
+                name="cgpa"
+                placeholder="Enter CGPA"
+                required
+            >
+
+            <label>Internship Experience</label>
+
+            <select name="internship" required>
+
+                <option value="">Select</option>
+
+                <option value="Yes">Yes</option>
+
+                <option value="No">No</option>
+
+            </select>
+
+            <label>Number of Projects</label>
+
+            <input
+                type="number"
+                name="projects"
+                placeholder="Enter number of projects"
+                required
+            >
+
+            <label>IQ</label>
+
+            <input
+                type="number"
+                name="aptitude"
+                placeholder="Enter IQ score"
+                required
+            >
+
+            <label>Communication Skills</label>
+
+            <input
+                type="number"
+                name="communication"
+                placeholder="Enter communication score"
+                required
+            >
+
+            <label>SSC Marks (%)</label>
+
+            <input
+                type="number"
+                step="0.01"
+                name="ssc"
+                placeholder="Enter SSC percentage"
+                required
+            >
+
+            <label>HSC Marks (%)</label>
+
+            <input
+                type="number"
+                step="0.01"
+                name="hsc"
+                placeholder="Enter HSC percentage"
+                required
+            >
+
+            <br>
+
+            <button class="btn" type="submit">
+
+                Predict Placement
+
+            </button>
+
+        </form>
+
+    </div>
+
+    {% if prediction %}
+
+    <div class="card">
+
+        <div class="section-title">
+
+            <span>RESULT</span>
+
+            <h2>{{ prediction }}</h2>
+
+        </div>
+
+    </div>
+
+    {% endif %}
+
+</section>
+
+{% endblock %}

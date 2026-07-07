@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}PlacementIQ{% endblock %}</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Crimson+Pro:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/variables.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/responsive.css') }}">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <h1>PlacementIQ</h1>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="/">Home</a></li>
+
+                <li><a href="/prediction">Prediction</a></li>
+
+                <li><a href="/analysis">Analysis</a></li>
+
+                <li><a href="/about">About</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= PAGE CONTENT ================= -->
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>PlacementIQ</h3>
+
+            <p>
+                Decision Tree Based College Placement Prediction System
+            </p>
+
+            <p>
+                Built using Python, Flask and Machine Learning
+            </p>
+
+            <p class="copyright">
+                © 2026 PlacementIQ | AI & Data Science Project
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{% block title %}
+Home | PlacementIQ
+{% endblock %}
+
+{% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="section-title">
+
+        <span>VOLUME I</span>
+
+        <h1>College Placement Prediction System</h1>
+
+    </div>
+
+    <div class="card">
+
+        <p>
+
+            Welcome to <strong>PlacementIQ</strong>, a machine learning-powered
+            web application developed to predict whether a student is likely to
+            be placed based on academic performance, internship experience,
+            aptitude score, communication skills, and project experience.
+
+        </p>
+
+        <br>
+
+        <a href="/prediction" class="btn">
+            Predict Placement
+        </a>
+
+        &nbsp;&nbsp;
+
+        <a href="/analysis" class="btn">
+            View Analysis
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= PROJECT OVERVIEW ================= -->
+
+<section>
+
+    <div class="section-title">
+
+        <span>VOLUME II</span>
+
+        <h2>Project Overview</h2>
+
+    </div>
+
+    <div class="card">
+
+        <p>
+
+            This project compares three machine learning algorithms:
+
+        </p>
+
+        <br>
+
+        <ul>
+
+            <li>Linear Regression</li>
+
+            <li>K-Nearest Neighbors (KNN)</li>
+
+            <li>Decision Tree</li>
+
+        </ul>
+
+        <br>
+
+        <p>
+
+            After evaluating all three models, the Decision Tree algorithm
+            achieved the best performance and was selected for deployment in
+            this web application.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<section>
+
+    <div class="section-title">
+
+        <span>VOLUME III</span>
+
+        <h2>Key Features</h2>
+
+    </div>
+
+    <div class="card">
+
+        <ul>
+
+            <li>Predict student placement instantly.</li>
+
+            <li>Decision Tree based prediction model.</li>
+
+            <li>Interactive and responsive user interface.</li>
+
+            <li>Detailed model comparison and analysis.</li>
+
+            <li>Built using Python, Flask, HTML, CSS, and JavaScript.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+{% endblock %}

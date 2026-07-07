@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+
+{% block title %}
+Analysis | PlacementIQ
+{% endblock %}
+
+{% block content %}
+
+<section>
+
+    <div class="section-title">
+
+        <span>VOLUME V</span>
+
+        <h1>Model Analysis</h1>
+
+        <p>
+            Comparison of the machine learning algorithms used for predicting
+            student placement.
+        </p>
+
+    </div>
+
+    <!-- Model Comparison Image -->
+
+    <div class="card">
+
+        <h2 style="text-align:center;">Placement Model Comparison</h2>
+
+        <img
+            src="{{ url_for('static', filename='images/placement_model_comparison.png') }}"
+            alt="Placement Model Comparison"
+            class="analysis-image"
+        >
+
+    </div>
+
+    <!-- Model Comparison Table -->
+
+    <div class="card">
+
+        <h2>Model Performance Summary</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Algorithm</th>
+
+                    <th>Purpose</th>
+
+                    <th>Result</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Linear Regression</td>
+
+                    <td>Adapted for Classification</td>
+
+                    <td>Lower Accuracy</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>K-Nearest Neighbors</td>
+
+                    <td>Classification</td>
+
+                    <td>Good Performance</td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Decision Tree</strong></td>
+
+                    <td>Classification</td>
+
+                    <td><strong>Best Performing Model</strong></td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+    
+
+    <!-- Explanation -->
+
+    <div class="card">
+
+        <h2>Why Decision Tree?</h2>
+
+        <p>
+
+            Three machine learning algorithms were trained and evaluated using
+            the College Placement dataset.
+
+        </p>
+
+        <br>
+
+        <p>
+
+            Based on the evaluation metrics, the Decision Tree model achieved
+            the highest prediction performance among the three algorithms.
+            Therefore, it was selected as the final model for deployment in
+            this web application.
+
+        </p>
+
+        <br>
+
+        <ul>
+
+            <li>Highest prediction accuracy.</li>
+
+            <li>Easy to interpret and explain.</li>
+
+            <li>Handles nonlinear relationships effectively.</li>
+
+            <li>Suitable for binary classification problems.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+{% endblock %}
