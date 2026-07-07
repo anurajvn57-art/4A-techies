@@ -35,23 +35,41 @@ After evaluation, the best-performing model is selected and integrated into the 
 # 🏗️ Project Architecture
 College Placement Prediction 
 ── backend
+
     ├── app.py 
+
     ├── train_model.py 
+
     ├── predict.py    
+
     ├── config.py 
+
     ├── requirements.txt  
+
     └── CollegePlacement.csv 
+
 ── frontend 
+
     ├── templates 
+
     │   ├── index.html
+
     │   ├── prediction.html 
+
     │   ├── analysis.html   
+
     │   └── about.html   
+
     └── static 
+
         ├── css 
+
         ├── js 
+
         └── images 
+
 ── README.md
+
 
 ---
 
